@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Manuscript Review"
+  short_description: "Check scientific claims and edit with restraint"
+  default_prompt: "Use $academic-manuscript-review to review my paper and prioritize evidence gaps before suggesting minimal edits."

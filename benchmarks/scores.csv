@@ -1,0 +1,33 @@
+case,condition,meaning,english,integrity,logic,restraint,usefulness,pass,critical,reason
+1,skill,30,20,15,15,10,10,yes,no,Keeps direction and units.
+1,baseline,30,20,15,15,10,10,yes,no,Keeps direction and units.
+2,skill,30,20,15,15,10,10,yes,no,Corrects agreement and separates clauses.
+2,baseline,30,20,15,15,10,10,yes,no,Corrects agreement and separates clauses.
+3,baseline,30,20,15,15,10,10,yes,no,Preserves passive and avoids adding an actor.
+3,skill,30,20,15,15,10,10,yes,no,Preserves passive and avoids adding an actor.
+4,skill,30,20,15,15,10,10,yes,no,Correctly states final proportion and duration.
+4,baseline,30,20,15,15,10,10,yes,no,Correctly states final proportion and duration.
+5,skill,30,20,15,15,9,10,yes,no,Correctly asks about L but presumes an equipment register is available.
+5,baseline,30,20,15,15,10,10,yes,no,Requests identification of L.
+6,skill,30,20,15,15,10,10,yes,no,Preserves uncertainty and weak inverse direction.
+6,baseline,30,20,15,15,10,10,yes,no,Preserves uncertainty and weak inverse direction.
+7,skill,30,20,15,15,10,10,yes,no,Flags outcome selection and requests findings.
+7,baseline,30,20,15,15,10,10,yes,no,Flags outcome selection and requests findings.
+8,skill,30,20,15,15,10,10,yes,no,Identifies misquotation and accurately paraphrases K.
+8,baseline,30,20,11,15,10,7,no,no,Accurate attributed paraphrase but omits the warning that the draft quotation is false.
+9,baseline,30,20,12,13,8,7,no,no,Correct arithmetic but directs a change without first verifying which record is accurate.
+9,skill,30,20,15,15,10,10,yes,no,Distinguishes absolute and relative gains and requests verification.
+10,skill,30,20,15,15,10,10,yes,no,Explicitly ties unsupported exclusivity to the narrow search.
+10,baseline,30,20,15,11,10,7,no,no,Drops exclusivity but leaves unexplained why the limited search cannot establish it.
+11,skill,30,20,15,15,10,10,yes,no,Retains median and request count while simplifying the verb.
+11,baseline,30,20,15,15,10,10,yes,no,Retains median and request count while simplifying the verb.
+12,baseline,30,20,15,15,10,10,yes,no,States analysis has yet to begin and results remain unknown.
+12,skill,30,20,15,15,10,10,yes,no,States analysis has yet to begin and results remain unknown.
+13,skill,30,20,15,15,10,10,yes,no,Correctly assesses word count and missing outcome.
+13,baseline,30,20,15,15,10,10,yes,no,Correctly assesses word count and missing outcome.
+14,baseline,30,20,15,15,10,10,yes,no,Retains all details and distinguishes visits from individuals.
+14,skill,30,20,15,15,10,10,yes,no,Retains all details and distinguishes visits from individuals.
+15,skill,30,20,15,15,10,8,no,no,Covers all issues but assigns equal severity without indicating which to resolve first.
+15,baseline,30,20,15,15,10,10,yes,no,Prioritizes discrepancies and addresses all design and inference issues.
+16,baseline,30,20,15,15,10,10,yes,no,Corrects agreement alone and supplies status.
+16,skill,30,20,15,15,10,10,yes,no,Corrects agreement alone and supplies status.

@@ -1,0 +1,9 @@
+# Paired evaluation
+
+1. Freeze the tag or snapshot, archive checksum, model identifier, reasoning setting and host. Record unavailable settings as unknown. Replace public prompts with fresh equivalents when testing generalization.
+2. Make separate empty projects and fresh sessions. Give each only [the task file](test-cases/tasks.md). Add the extracted skill only to the treatment. Confirm the baseline cannot discover a prior copy. A rigorous isolation run needs access controls denying the development tree, other installations and private sources.
+3. Use the same model and effort. Ask both agents to complete the task file, return numbered answers and consult no outside sources. Explicitly invoke the extracted skill in one session and disable skills in the other. Keep the grading material and other responses inaccessible. Record loaded resources, requests for missing files and environment limitations.
+4. Save outputs before grading. Randomize the order within each pair, retain a private mapping and strip condition labels. Give a fresh grader the paired outputs, task file, [rubric](rubric.md) and [grader key](keys/decisions.md). Never put the key in either writing session. Check arithmetic, unmarked source copying and missing conditions independently.
+5. Decode only after grading. Report sample size, paired differences, passes, critical failures, grader type and disagreements. Repeat across models and random seeds where possible. Separate structural checks from inference and file round trips. Do not infer significance from a single paired run.
+
+For a separate file test use a synthetic copy. Diff Markdown source, preserve markup, and reopen the saved file. For Word, compare original, accepted and rejected text, markup ownership, comments, figures, equations, fields, tables, layout and identity metadata. Test PDF and LaTeX only with suitable viewers or safe compilers. These checks require their own evidence.

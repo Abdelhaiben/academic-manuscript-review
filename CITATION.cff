@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this release if you use its workflow or benchmark."
+title: "Academic Manuscript Review"
+type: software
+authors:
+  - name: "Abdelhaiben"
+version: "0.2.0-beta.1"
+license: MIT
+abstract: "A standalone Codex skill for evidence-aware review and restrained editing of scientific manuscripts."
