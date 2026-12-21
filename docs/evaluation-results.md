@@ -1,6 +1,14 @@
-# Evaluation of 0.2.0-beta.1
+# Passage evaluation of 0.2.0-beta.2
 
-**Scope** â€” One paired trial of 16 newly written synthetic tasks, 32 outputs and one blinded model grader. No human expert panel or significance testing. An earlier development audit identified unsupported inferences after selective exclusions and unmarked source copying. Its materials and scores are excluded from this benchmark.
+One fresh agent completed [16 independent prompts](../benchmarks/test-cases/passages.md) as a single batch using an extracted skill and the task file. I checked its responses against the [separate criteria](../benchmarks/keys/passages.md). Detect 3/3, Suggest 3/3, Rewrite 5/5, explicit Compare 3/3 and implicit Compare 2/2 met those checks. The technical filter description and the two-sentence leak example were unchanged. The ambiguous Rewrite corrected agreement and left one inline query. No course material was requested.
+
+A separate agent repeated the 16 earlier synthetic tasks. Targeted regression checks confirmed that the agent asked for missing study results, flagged a false quotation, preserved Markdown and prioritized the conflicting route measurements. This repeat was not a new paired comparison. A question in item 5 assumed the note was a log, a reminder to avoid inferring source types.
+
+Both runs used the host's default model and reasoning settings with explicit paths, separate fresh contexts and no external research. The skill was repackaged after whitespace cleanup with unchanged wording. The host filesystem was shared. These are small model-based checks, without human adjudication, strict isolation or a test of automatic skill discovery. They do not establish reliability on unseen papers. The earlier scores below apply only to the previous release.
+
+## Evaluation of 0.2.0-beta.1
+
+**Scope** — One paired trial of 16 newly written synthetic tasks, 32 outputs and one blinded model grader. No human expert panel or significance testing. An earlier development audit identified unsupported inferences after selective exclusions and unmarked source copying. Its materials and scores are excluded from this benchmark.
 
 | Measure | Baseline | Skill |
 |---|---:|---:|

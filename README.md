@@ -2,10 +2,23 @@
 
 A standalone Codex skill for researchers, graduate students and scientific editors. It helps readers trace a claim to its evidence, decide what needs revision and keep the author's language where it already works.
 
-**0.2.0-beta.1 Ã‚Â· Supervised use Ã‚Â· [Download the standalone skill](https://github.com/Abdelhaiben/academic-manuscript-review/releases/download/v0.2.0-beta.1/academic-manuscript-review-0.2.0-beta.1.zip)**  
-[Install](docs/installation.md) Ã‚Â· [Usage](docs/usage.md) Ã‚Â· [Evaluation](docs/evaluation-results.md) Ã‚Â· [Limitations](docs/limitations.md)
+**0.2.0-beta.2 candidate · Supervised use · [Published beta.1](https://github.com/Abdelhaiben/academic-manuscript-review/releases/tag/v0.2.0-beta.1)**
 
-## Start with a real decision
+[Install](docs/installation.md) · [Usage](docs/usage.md) · [Evaluation](docs/evaluation-results.md) · [Limitations](docs/limitations.md)
+
+## Edit a sentence or paragraph
+
+Paste the text alone with the skill name for a before-and-after comparison. No journal name or full manuscript is needed. Choose **Detect** for issues only, **Suggest** for specific changes and reasons, **Rewrite** for the final text or **Compare** for the original, revision and explanation.
+
+~~~text
+$academic-manuscript-review Rewrite: The instrument performs a calculation of the average voltage.
+~~~
+
+Expected output: The instrument calculates the average voltage.
+
+See [passage examples](docs/usage.md). Use this checkout or the beta.2 ZIP for these modes. The earlier published package predates them.
+
+## Review a manuscript
 
 Copy the folder under [skills](skills/academic-manuscript-review/SKILL.md) into your project's `.agents/skills` directory, or extract the standalone ZIP there. Select the skill in Codex and try one of these prompts.
 
@@ -37,7 +50,7 @@ See [proofreading](examples/proofreading.md), [minimal revision](examples/minima
 
 ## Evidence and limits
 
-One model-graded paired run on 16 original synthetic tasks yielded 15 passes with the skill and 13 without. The skill missed explicit prioritization on the paper-length item. The small sample, near-ceiling scores and shared host limit interpretation. The published GitHub installer paths were verified on Windows. Full filesystem isolation and native document editing with this version remain unverified. See the [results](docs/evaluation-results.md), [benchmark protocol](benchmarks/evaluation-protocol.md) and [release checklist](docs/readiness.md).
+For beta.1, one model-graded paired run on 16 original synthetic tasks yielded 15 passes with the skill and 13 without. The skill missed explicit prioritization on the paper-length item. The small sample, near-ceiling scores and shared host limit interpretation. The beta.1 GitHub installer paths were verified on Windows. Full filesystem isolation and native document editing with this version remain unverified. See the [results](docs/evaluation-results.md), [benchmark protocol](benchmarks/evaluation-protocol.md) and [release checklist](docs/readiness.md).
 
 Use only material you have permission to process. Check venue and institutional AI rules before sharing drafts or reviews. Verify evidence, attribution, identity metadata and disclosures personally. This skill cannot certify scientific correctness or submission readiness.
 

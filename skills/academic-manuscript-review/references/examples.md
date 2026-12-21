@@ -36,3 +36,22 @@ These fictional examples are for editing practice. No numbers or source labels e
 | C5 | The scatterplot proves repeatability. | Request repeated measurements, conditions and a repeatability estimate. | A fitted trend need not measure agreement. |
 | C6 | We recorded 17 visits. Birds visit to feed. We observed one feeder for an hour. | Birds visit to feed. During one hour at one feeder, we recorded 17 visits. | Keep the background if supported. Visits need not be distinct birds. |
 | C7 | We have deposited the model. The deposit is scheduled for Friday. | Ask whether deposit occurred. If pending, report only the plan. | Check the repository record before claiming completion. |
+
+## Cutting without changing the claim
+
+| ID | Draft | Decision | Reason or exception |
+|---|---|---|---|
+| D1 | It is worth pointing out that the seals leaked due to the fact that the housing cracked. | The seals leaked because the housing cracked. | Remove framing and shorten the existing causal link. Do not infer causality from timing alone. |
+| D2 | There are four cores that share the bus. | Four cores share the bus. | Lead with the count. Keep existential language when presence is the point. |
+| D3 | The pipeline performs the alignment of reads and the removal of duplicates. | The pipeline aligns reads and removes duplicates. | Coordinate actions with one known actor. Preserve the order. |
+| D4 | The assay did not fail to detect the marker. | The assay detected the marker. | Only if detection was the sole criterion for success. A failure to reject a hypothesis is different. |
+| D5 | It was not unusual for the gate to stick. | Keep unless frequency is documented. | “Often” could overstate a cautious observation. |
+| D6 | The simulations predict that there will be a loss of about 4% if the coating is porous. | The simulations predict a loss of about 4% if the coating is porous. | Keep attribution, condition and approximation. |
+| D7 | Between 2% and 5% of frames are estimated to arrive late. | An estimated 2–5% of frames arrive late. | Retain the estimate and range without supplying an observer. |
+| D8 | In most surveys, higher canopy density was found to be associated with lower soil temperature. | In most surveys, higher canopy density was associated with lower soil temperature. | Keep the reporting frequency and association. Do not imply cooling. |
+| D9 | As is evident from Fig. 3, there were two stalls when the clock ran below 80 MHz. | Figure 3 shows two stalls below 80 MHz. | Use only if the clock is unambiguous. Keep the strict threshold and figure reference. |
+| D10 | At low load, the rate of intake is equal to the rate of drainage, whereas at high load the rate of intake exceeds the rate of drainage. | At low load, intake and drainage rates match. At high load, intake exceeds drainage. | Pair the conditions and keep the direction. |
+| D11 | The instrument records displacement, measures strain and the monitoring of pressure is performed by it. | The instrument records displacement, measures strain and monitors pressure. | Match verb forms without making all three measurements identical. |
+| D12 | We used a notch filter to remove hum. The purpose of this filter was to remove hum. | We used a notch filter to remove hum. | Delete only the repeated purpose. Keep a second sentence that explains the mechanism. |
+| D13 | The sampler writes to a ring buffer. This circular buffer holds eight events. | The sampler writes to a ring buffer that holds eight events. | Combine if both terms name the same object and no definition is needed. |
+| D14 | The patch guards against overflow and plays a role in logging. | Keep. | “Prevents overflow and logs events” would guarantee success and assign direct responsibility. |
