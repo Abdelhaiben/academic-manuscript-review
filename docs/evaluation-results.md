@@ -1,6 +1,6 @@
 # Evaluation of 0.2.0-beta.1
 
-**Scope** — One paired trial of 16 newly written synthetic tasks, 32 outputs and one blinded model grader. No human expert panel or significance testing. An earlier development audit identified unsupported inferences after selective exclusions and unmarked source copying. Its materials and scores are excluded from this benchmark.
+**Scope** â€” One paired trial of 16 newly written synthetic tasks, 32 outputs and one blinded model grader. No human expert panel or significance testing. An earlier development audit identified unsupported inferences after selective exclusions and unmarked source copying. Its materials and scores are excluded from this benchmark.
 
 | Measure | Baseline | Skill |
 |---|---:|---:|
@@ -24,4 +24,4 @@ Fresh Codex agents inherited the same GPT-6-based host model and default reasoni
 
 Windows Codex CLI 0.179.0-alpha.5.1 listed no skill of this name in the control project and one enabled copy at the extracted project's path under a temporary profile. This was discovery via the local app server. The writing agent explicitly loaded the packaged instructions and references in a fresh context. It did not ask for teaching materials. This does not prove automatic selection, a live CLI inference session or enforced filesystem isolation. The agents shared a host where the development tree and an earlier installation existed. Access restrictions were instructions rather than an OS security boundary.
 
-The offline validator checks packaging and links. It does not assess prose quality. This version has not been tested on a real submission, with native Word review, against a live journal, on macOS or Linux, or through an actual GitHub release. See [remaining gates](readiness.md).
+The offline validator checks packaging and links. It does not assess prose quality. This version has not been tested on a real submission, with native Word review, against a live journal, on macOS or Linux, or in a strictly isolated environment. After publication, both default-branch and tagged GitHub installer runs on Windows matched the validated package byte for byte. See [remaining gates](readiness.md).

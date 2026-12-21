@@ -21,5 +21,5 @@ Public beta 0.2.0-beta.1 is intended for supervised testing. The checks below re
 
 ## Distribution follow-up
 
-- [ ] Verify the published default-branch and tagged installer routes once available. Compare the downloaded asset against the approved checksum.
+- [x] Verified both published installer routes in separate temporary directories on Windows. Both matched all 12 local files. Both downloaded ZIPs and the checksum file matched their local copies.
 - [ ] Test additional operating systems and native document workflows before making support claims.

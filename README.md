@@ -2,8 +2,8 @@
 
 A standalone Codex skill for researchers, graduate students and scientific editors. It helps readers trace a claim to its evidence, decide what needs revision and keep the author's language where it already works.
 
-**0.2.0-beta.1 Â· Supervised use Â· [Download the standalone skill](https://github.com/Abdelhaiben/academic-manuscript-review/releases/download/v0.2.0-beta.1/academic-manuscript-review-0.2.0-beta.1.zip)**  
-[Install](docs/installation.md) Â· [Usage](docs/usage.md) Â· [Evaluation](docs/evaluation-results.md) Â· [Limitations](docs/limitations.md)
+**0.2.0-beta.1 Ã‚Â· Supervised use Ã‚Â· [Download the standalone skill](https://github.com/Abdelhaiben/academic-manuscript-review/releases/download/v0.2.0-beta.1/academic-manuscript-review-0.2.0-beta.1.zip)**  
+[Install](docs/installation.md) Ã‚Â· [Usage](docs/usage.md) Ã‚Â· [Evaluation](docs/evaluation-results.md) Ã‚Â· [Limitations](docs/limitations.md)
 
 ## Start with a real decision
 
@@ -37,7 +37,7 @@ See [proofreading](examples/proofreading.md), [minimal revision](examples/minima
 
 ## Evidence and limits
 
-One model-graded paired run on 16 original synthetic tasks yielded 15 passes with the skill and 13 without. The skill missed explicit prioritization on the paper-length item. The small sample, near-ceiling scores and shared host limit interpretation. Full filesystem isolation, live GitHub installation and native document editing with this version remain unverified. See the [results](docs/evaluation-results.md), [benchmark protocol](benchmarks/evaluation-protocol.md) and [release checklist](docs/readiness.md).
+One model-graded paired run on 16 original synthetic tasks yielded 15 passes with the skill and 13 without. The skill missed explicit prioritization on the paper-length item. The small sample, near-ceiling scores and shared host limit interpretation. The published GitHub installer paths were verified on Windows. Full filesystem isolation and native document editing with this version remain unverified. See the [results](docs/evaluation-results.md), [benchmark protocol](benchmarks/evaluation-protocol.md) and [release checklist](docs/readiness.md).
 
 Use only material you have permission to process. Check venue and institutional AI rules before sharing drafts or reviews. Verify evidence, attribution, identity metadata and disclosures personally. This skill cannot certify scientific correctness or submission readiness.
 
