@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0-beta.2 — local candidate
+## 0.2.0-beta.2
 
 - Added Detect, Suggest, Rewrite and default Compare for isolated academic prose.
 - Added 14 examples covering clutter, conditions, precision, repeated explanations and related decisions.

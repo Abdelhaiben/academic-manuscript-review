@@ -2,13 +2,9 @@
 
 This is a standalone Codex skill. Use one installation method. No course files, scripts, Python environment or network connection to a source library are needed for the writing instructions. Codex itself may require connectivity.
 
-## Local beta.2 candidate
+## Published beta.2
 
-For the new passage modes, use the supplied `academic-manuscript-review-0.2.0-beta.2.zip` or the skill directory in this checkout. Follow the same extraction steps below. The GitHub prompts describe the earlier published version until the candidate is released.
-
-## Published beta.1
-
-Download the skill asset named `academic-manuscript-review-0.2.0-beta.1.zip` from the [beta release](https://github.com/Abdelhaiben/academic-manuscript-review/releases/tag/v0.2.0-beta.1) or use the supplied local ZIP. Extract it with your file manager. Inspect the instructions before installing. Copy the one folder named `academic-manuscript-review` into the desired location below. Its immediate children must include `SKILL.md`, `references`, `assets` and `agents`. Avoid an extra nested directory.
+Download the skill asset named `academic-manuscript-review-0.2.0-beta.2.zip` from the [beta release](https://github.com/Abdelhaiben/academic-manuscript-review/releases/tag/v0.2.0-beta.2) or use the supplied local ZIP. Extract it with your file manager. Inspect the instructions before installing. Copy the one folder named `academic-manuscript-review` into the desired location below. Its immediate children must include `SKILL.md`, `references`, `assets` and `agents`. Avoid an extra nested directory.
 
 | Scope | Windows | macOS and Linux |
 |---|---|---|
@@ -28,7 +24,7 @@ $skill-installer Install skills/academic-manuscript-review from Abdelhaiben/acad
 For a pinned release:
 
 ~~~text
-$skill-installer Install https://github.com/Abdelhaiben/academic-manuscript-review/tree/v0.2.0-beta.1/skills/academic-manuscript-review
+$skill-installer Install https://github.com/Abdelhaiben/academic-manuscript-review/tree/v0.2.0-beta.2/skills/academic-manuscript-review
 ~~~
 
 The installer can use its own Codex skills directory. Record the actual destination it reports. Do not add a second manual copy. If the installer is unavailable, choose the tag on GitHub and copy the same subfolder from that version.

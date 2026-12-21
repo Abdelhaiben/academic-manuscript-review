@@ -2,7 +2,7 @@
 
 A standalone Codex skill for researchers, graduate students and scientific editors. It helps readers trace a claim to its evidence, decide what needs revision and keep the author's language where it already works.
 
-**0.2.0-beta.2 candidate · Supervised use · [Published beta.1](https://github.com/Abdelhaiben/academic-manuscript-review/releases/tag/v0.2.0-beta.1)**
+**0.2.0-beta.2 · Supervised use · [Download beta.2](https://github.com/Abdelhaiben/academic-manuscript-review/releases/download/v0.2.0-beta.2/academic-manuscript-review-0.2.0-beta.2.zip)**
 
 [Install](docs/installation.md) · [Usage](docs/usage.md) · [Evaluation](docs/evaluation-results.md) · [Limitations](docs/limitations.md)
 
@@ -50,7 +50,7 @@ See [proofreading](examples/proofreading.md), [minimal revision](examples/minima
 
 ## Evidence and limits
 
-For beta.1, one model-graded paired run on 16 original synthetic tasks yielded 15 passes with the skill and 13 without. The skill missed explicit prioritization on the paper-length item. The small sample, near-ceiling scores and shared host limit interpretation. The beta.1 GitHub installer paths were verified on Windows. Full filesystem isolation and native document editing with this version remain unverified. See the [results](docs/evaluation-results.md), [benchmark protocol](benchmarks/evaluation-protocol.md) and [release checklist](docs/readiness.md).
+In beta.2, all 16 passage prompts met the model-assessed checks in one batch. This was a small trial without a paired baseline. For beta.1, one model-graded paired run on 16 original synthetic tasks yielded 15 passes with the skill and 13 without. The skill missed explicit prioritization on the paper-length item. The small sample, near-ceiling scores and shared host limit interpretation. The beta.1 GitHub installer paths were verified on Windows. Full filesystem isolation and native document editing with this version remain unverified. See the [results](docs/evaluation-results.md), [benchmark protocol](benchmarks/evaluation-protocol.md) and [release checklist](docs/readiness.md).
 
 Use only material you have permission to process. Check venue and institutional AI rules before sharing drafts or reviews. Verify evidence, attribution, identity metadata and disclosures personally. This skill cannot certify scientific correctness or submission readiness.
 
